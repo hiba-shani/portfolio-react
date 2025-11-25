@@ -1,0 +1,97 @@
+.projects {
+    background: #0a0a0f;
+    /* Deep premium dark */
+    padding: 70px 40px;
+    min-height: 80vh;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 42px;
+    color: #f5d47a;
+    /* Royal Gold */
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+}
+
+/* PROJECT CONTAINER */
+.project-container {
+    display: flex;
+    justify-content: center;
+}
+
+.project-card {
+    display: flex;
+    gap: 30px;
+    background: #13131a;
+    padding: 25px;
+    border-radius: 12px;
+    width: 80%;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.12);
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 35px rgba(255, 215, 0, 0.2);
+}
+
+/* IMAGE */
+.project-card img {
+    width: 330px;
+    height: 230px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid rgba(255, 215, 0, 0.4);
+}
+
+/* TEXT CONTENT */
+.project-info {
+    max-width: 550px;
+}
+
+.project-info h3 {
+    font-size: 28px;
+    color: #f5d47a;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    color: #d2d2d2;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.project-links a {
+    padding: 10px 25px;
+    background: transparent;
+    border: 2px solid #f5d47a;
+    color: #f5d47a;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.project-links a:hover {
+    background: #f5d47a;
+    color: #0a0a0f;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .project-card {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .project-card img {
+        width: 100%;
+        height: 250px;
+    }
+}

@@ -1,0 +1,90 @@
+.contact {
+    background: #0a0a0f;
+    /* Dark royal background */
+    padding: 70px 40px;
+    color: white;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+
+.contact h2 {
+    font-size: 42px;
+    color: #f5d47a;
+    /* Royal Gold */
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.contact-text {
+    color: #d3d3d3;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* CONTACT DETAILS */
+.contact-details {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.info-box {
+    background: #13131a;
+    padding: 18px 25px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.info-box:hover {
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.18);
+    transform: translateY(-3px);
+}
+
+.info-icon {
+    font-size: 25px;
+    color: #f5d47a;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.icon {
+    font-size: 28px;
+    color: #f5d47a;
+    padding: 12px;
+    border-radius: 50%;
+    border: 2px solid #f5d47a;
+    transition: 0.3s ease;
+}
+
+.icon:hover {
+    background: #f5d47a;
+    color: #0a0a0f;
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.35);
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .contact-details {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info-box {
+        width: 90%;
+        justify-content: center;
+    }
+}

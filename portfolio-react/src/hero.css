@@ -1,0 +1,116 @@
+
+
+.section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 6%;
+  gap: 40px;
+  flex-wrap: wrap;
+  background: #0a0a0a;
+  color: #eae6dc;
+  
+}
+
+/* Left side */
+.hero-left {
+  flex: 1 1 450px;
+}
+
+/* Title styles */
+.hero-left h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #eae6dc;
+  padding-top: 20px;
+}
+
+.hero-left h1 span {
+  color: #d4af37; /* gold */
+}
+
+.hero-left h3 {
+  margin-top: 4px;
+  color: #d4af37;
+  font-weight: 600;
+}
+
+.hero-left p {
+  color: #c8c1b3;
+  margin-top: 12px;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* Buttons */
+.hero-buttons {
+  margin-top: 18px;
+  display: flex;
+  gap: 14px;
+}
+
+.btn {
+  background: #d4af37;
+  color: black;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.25s ease;
+  border: none;
+}
+
+.btn:hover {
+ 
+    background: #f5d77c;
+    box-shadow: 0 0 10px #d4af37;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(212,175,55,0.25);
+  color: #d4af37;
+}
+
+.btn-outline:hover {
+  background: rgba(212,175,55,0.08);
+}
+
+/* Right side - Profile image card */
+.hero-right {
+  flex: 0 0 320px;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-image {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid rgba(212,175,55,0.18);
+  box-shadow: 0 0 40px rgba(212,175,55,0.1);
+  transition: 0.3s ease;
+}
+
+.profile-image:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 60px rgba(212,175,55,0.22);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .section {
+    padding: 60px 5%;
+    text-align: center;
+  }
+
+  .hero-left h1 {
+    font-size: 38px;
+  }
+
+  .hero-right {
+    margin-top: 20px;
+  }
+}
